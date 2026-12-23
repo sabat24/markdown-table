@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace Tests\sabat24\MarkdownTable;
+namespace Tests\Sabat24\MarkdownTable;
 
 use PHPUnit\Framework\Attributes\DataProvider;
-use sabat24\MarkdownTable\Column;
-use sabat24\MarkdownTable\Table;
+use Sabat24\MarkdownTable\Column;
+use Sabat24\MarkdownTable\Table;
 use PHPUnit\Framework\TestCase;
 
 class TableTest extends TestCase

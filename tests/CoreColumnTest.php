@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace Tests\sabat24\MarkdownTable;
+namespace Tests\Sabat24\MarkdownTable;
 
-use sabat24\MarkdownTable\Column;
+use Sabat24\MarkdownTable\Column;
 use PHPUnit\Framework\TestCase;
 
 class CoreColumnTest extends TestCase

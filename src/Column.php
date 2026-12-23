@@ -1,6 +1,6 @@
 <?php
 
-namespace sabat24\MarkdownTable;
+namespace Sabat24\MarkdownTable;
 
 use RuntimeException;
 

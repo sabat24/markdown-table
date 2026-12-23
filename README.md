@@ -47,7 +47,7 @@ composer require sabat24/markdown-table
 Typical usage (defaults to align left):
 
 ```php
-use sabat24\MarkdownTable\Table;
+use Sabat24\MarkdownTable\Table;
 
 $table = new Table(['Branch', 'Commit']);
 echo $table->getString([
@@ -68,7 +68,7 @@ Yields:
 With align:
 
 ```php
-use sabat24\MarkdownTable\Table;
+use Sabat24\MarkdownTable\Table;
 
 $table = new Table(['Beep', 'No.', 'Boop']);
 $table->setAlignment(['l', 'c', 'r']);
@@ -94,7 +94,7 @@ Yields:
 With automatic headers:
 
 ```php
-use sabat24\MarkdownTable\Table;
+use Sabat24\MarkdownTable\Table;
 
 $table = new Table(options: ['autoHeaders' => true]);
 echo $table->getString([
@@ -118,7 +118,7 @@ Yields:
 With custom string length function:
 
 ```php
-use sabat24\MarkdownTable\Table;
+use Sabat24\MarkdownTable\Table;
 
 // Using a custom function for handling special characters like emoji properly
 function stringWidth($string): int
@@ -142,7 +142,7 @@ echo $table->getString([
 With allowed HTML tags:
 
 ```php
-use sabat24\MarkdownTable\Table;
+use Sabat24\MarkdownTable\Table;
 
 $table = new Table(['Feature', 'Description']);
 $table->setOptions(['allowedTags' => ['br', 'strong', 'em']]);

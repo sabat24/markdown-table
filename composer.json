@@ -42,12 +42,12 @@
   },
   "autoload": {
     "psr-4": {
-      "sabat24\\MarkdownTable\\": "src/"
+      "Sabat24\\MarkdownTable\\": "src/"
     }
   },
   "autoload-dev": {
     "psr-4": {
-      "Tests\\sabat24\\MarkdownTable\\": "tests/"
+      "Tests\\Sabat24\\MarkdownTable\\": "tests/"
     }
   },
   "scripts": {

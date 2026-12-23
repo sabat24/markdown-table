@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace sabat24\MarkdownTable;
+namespace Sabat24\MarkdownTable;
 
 /**
  * Generates a Markdown table for a fixed number of columns from an array of rows.
@@ -79,9 +79,6 @@ final class Table
 
     /**
      * Determine whether this table has column with specified position.
-     *
-     * @param int|string $pos
-     * @return bool
      */
     public function hasColumn(int | string $pos): bool
     {
